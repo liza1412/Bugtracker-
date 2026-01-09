@@ -1,0 +1,45 @@
+BugTracker_Project/
+│
+├── config/
+│   └── database.php              # Database connection configuration
+│
+├── models/                        # OOP Models
+│   ├── User.php                  # User model with authentication
+│   ├── Ticket.php                # Ticket model with CRUD operations
+│   └── Category.php              # Category model
+│
+├── views/                         # PHP Views
+│   ├── login.php                 # Login page
+│   ├── register.php              # Registration page
+│   ├── dashboard.php             # Main dashboard with ticket list
+│   ├── ticket_form.php           # Create/Edit ticket form
+│   └── logout.php                # Logout handler
+│
+├── controllers/                   # AJAX Controllers
+│   ├── update_status.php         # Update ticket status
+│   └── delete_ticket.php         # Delete ticket
+│
+├── includes/
+│   └── auth.php                  # Authentication helpers
+│
+├── public/                        # Public assets
+│   ├── css/
+│   │   └── style.css             # Main stylesheet (responsive)
+│   └── js/
+│       └── main.js               # JavaScript interactions (AJAX)
+│
+├── database/
+│   └── schema.sql                # Complete database schema with test data
+│
+├── documentation/
+│   └── DOSSIER_CONCEPTION.md     # Complete conception document
+│
+├── .htaccess                     # Apache configuration
+├── .gitignore                    # Git ignore rules
+├── index.php                     # Main entry point
+├── README.md                     # Project documentation
+├── INSTALLATION.md               # Installation guide
+└── PROJECT_STRUCTURE.txt         # This file
+
+TOTAL FILES: 19
+LINES OF CODE: ~2500+
